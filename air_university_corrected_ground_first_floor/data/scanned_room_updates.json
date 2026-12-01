@@ -1,0 +1,2177 @@
+[
+  {
+    "room": "A201",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Monday",
+    "start": "12:00",
+    "end": "13:20",
+    "subject": "Fahm-e-Quran I",
+    "teacher": "HE - Uman Sarwar",
+    "section": "BSEng-1",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 1
+  },
+  {
+    "room": "A201",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Monday",
+    "start": "13:20",
+    "end": "14:40",
+    "subject": "AI-Assisted Content Design Lab",
+    "teacher": "Ms. Mashal Ayaz",
+    "section": "BSCMS-3",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 1
+  },
+  {
+    "room": "A201",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Monday",
+    "start": "14:40",
+    "end": "16:00",
+    "subject": "Introduction to Critical Pedagogy",
+    "teacher": "Ms. Sonia Kanwal",
+    "section": "BSEng-7",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 1
+  },
+  {
+    "room": "A201",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Tuesday",
+    "start": "09:20",
+    "end": "10:40",
+    "subject": "Psycholinguistics",
+    "teacher": "Dr. Syeda Huma Batool Naqvi",
+    "section": "BSEng-5",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 1
+  },
+  {
+    "room": "A201",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Tuesday",
+    "start": "10:40",
+    "end": "12:00",
+    "subject": "American Literature",
+    "teacher": "Adil Khan",
+    "section": "BSEng-7",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 1
+  },
+  {
+    "room": "A201",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Tuesday",
+    "start": "13:20",
+    "end": "14:40",
+    "subject": "Morphology",
+    "teacher": "Dr. Sadia Saeed",
+    "section": "BSEng-3",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 1
+  },
+  {
+    "room": "A201",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Tuesday",
+    "start": "14:40",
+    "end": "16:00",
+    "subject": "Theory and Practice of Language Teaching",
+    "teacher": "Ms. Sonia Kanwal",
+    "section": "BSEng-6",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 1
+  },
+  {
+    "room": "A201",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Wednesday",
+    "start": "08:00",
+    "end": "09:20",
+    "subject": "Functional English / English III: Communication & Presentation",
+    "teacher": "Adil Khan",
+    "section": "BSEng-1 / BSEng Additional",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 1
+  },
+  {
+    "room": "A201",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Wednesday",
+    "start": "09:20",
+    "end": "10:40",
+    "subject": "Advisory Class",
+    "teacher": "Adil Khan",
+    "section": "BSEng-1",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 1
+  },
+  {
+    "room": "A201",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Wednesday",
+    "start": "10:40",
+    "end": "12:00",
+    "subject": "Pakistan's Media Systems and Society",
+    "teacher": "Ms. Mashal Ayaz",
+    "section": "BSCMS-1",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 1
+  },
+  {
+    "room": "A201",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Wednesday",
+    "start": "12:00",
+    "end": "13:20",
+    "subject": "Classical and Renaissance Drama",
+    "teacher": "Kashif Jamshaid",
+    "section": "BSEng-4",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 1
+  },
+  {
+    "room": "A201",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Wednesday",
+    "start": "13:20",
+    "end": "14:40",
+    "subject": "Research Methods",
+    "teacher": "Dr. Humera Faraz",
+    "section": "BSEng-7 / Additional",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 1
+  },
+  {
+    "room": "A201",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Thursday",
+    "start": "08:00",
+    "end": "09:20",
+    "subject": "Introduction to Environmental Sciences",
+    "teacher": "Dr. Mureed Kazim",
+    "section": "BSEng-3",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 1
+  },
+  {
+    "room": "A201",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Thursday",
+    "start": "09:20",
+    "end": "10:40",
+    "subject": "Introduction to Literary Studies",
+    "teacher": "Dr. Sareer Ahmad",
+    "section": "BSEng-1",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 1
+  },
+  {
+    "room": "A201",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Thursday",
+    "start": "10:40",
+    "end": "12:00",
+    "subject": "Psycholinguistics",
+    "teacher": "Dr. Syeda Huma Batool Naqvi",
+    "section": "BSEng-5",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 1
+  },
+  {
+    "room": "A201",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Thursday",
+    "start": "13:20",
+    "end": "14:40",
+    "subject": "Language and Brain",
+    "teacher": "Dr. Syeda Huma Batool Naqvi",
+    "section": "BSEng-7",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 1
+  },
+  {
+    "room": "A201",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Thursday",
+    "start": "14:40",
+    "end": "16:00",
+    "subject": "Modern Literary Classics",
+    "teacher": "Kashif Jamshaid",
+    "section": "BSEng-6",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 1
+  },
+  {
+    "room": "A201",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Friday",
+    "start": "08:00",
+    "end": "09:20",
+    "subject": "Civics and Community Engagement",
+    "teacher": "Tehreem Zarar",
+    "section": "BSEng-4",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 1
+  },
+  {
+    "room": "A201",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Friday",
+    "start": "09:20",
+    "end": "10:40",
+    "subject": "Civics and Community Engagement",
+    "teacher": "Tehreem Zarar",
+    "section": "BSEng-4",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 1
+  },
+  {
+    "room": "A201",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Friday",
+    "start": "10:40",
+    "end": "12:00",
+    "subject": "Entrepreneurship",
+    "teacher": "Ms. Shumaila Malik",
+    "section": "BSCMS-1",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 1
+  },
+  {
+    "room": "A201",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Friday",
+    "start": "12:00",
+    "end": "13:20",
+    "subject": "Entrepreneurship",
+    "teacher": "Ms. Shumaila Malik",
+    "section": "BSCMS-1",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 1
+  },
+  {
+    "room": "A203",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Monday",
+    "start": "09:20",
+    "end": "10:40",
+    "subject": "Islamic Studies and Ethics",
+    "teacher": "Dr. Tariq Ejaz",
+    "section": "BSEng-1",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 2
+  },
+  {
+    "room": "A203",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Monday",
+    "start": "10:40",
+    "end": "12:00",
+    "subject": "Literary Theory & Criticism",
+    "teacher": "Dr. Sareer Ahmad",
+    "section": "BSEng-5 / Additional",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 2
+  },
+  {
+    "room": "A203",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Monday",
+    "start": "12:00",
+    "end": "13:20",
+    "subject": "Foreign Language: French",
+    "teacher": "Tariq Amin",
+    "section": "BSEng-5",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 2
+  },
+  {
+    "room": "A203",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Monday",
+    "start": "13:20",
+    "end": "14:40",
+    "subject": "Philosophy: The Basics",
+    "teacher": "Ahmad Umer Ayaz",
+    "section": "BSEng-7",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 2
+  },
+  {
+    "room": "A203",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Monday",
+    "start": "14:40",
+    "end": "16:00",
+    "subject": "Film Studies",
+    "teacher": "Ahmad Umer Ayaz",
+    "section": "BSEng-6",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 2
+  },
+  {
+    "room": "A203",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Tuesday",
+    "start": "08:00",
+    "end": "09:20",
+    "subject": "Ideology and Constitution of Pakistan",
+    "teacher": "Mr. Sami Ur Rehman Chauhan",
+    "section": "BSEng-3",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 2
+  },
+  {
+    "room": "A203",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Tuesday",
+    "start": "09:20",
+    "end": "10:40",
+    "subject": "Ideology and Constitution of Pakistan",
+    "teacher": "Mr. Sami Ur Rehman Chauhan",
+    "section": "BSEng-3",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 2
+  },
+  {
+    "room": "A203",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Tuesday",
+    "start": "10:40",
+    "end": "12:00",
+    "subject": "Mathematics & Logics-II",
+    "teacher": "Dr. Asad Ullah",
+    "section": "BSEng-4",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 2
+  },
+  {
+    "room": "A203",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Tuesday",
+    "start": "13:20",
+    "end": "14:40",
+    "subject": "Introduction to Computer Assisted Language Learning",
+    "teacher": "Dr. Sadia Irshad",
+    "section": "BSEng-8",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 2
+  },
+  {
+    "room": "A203",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Tuesday",
+    "start": "14:40",
+    "end": "16:00",
+    "subject": "Introduction to World Englishes",
+    "teacher": "Dr. Mahwish Shamim",
+    "section": "BSEng-8",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 2
+  },
+  {
+    "room": "A203",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Wednesday",
+    "start": "08:00",
+    "end": "09:20",
+    "subject": "Foreign Language: French",
+    "teacher": "Tariq Amin",
+    "section": "BSEng-5",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 2
+  },
+  {
+    "room": "A203",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Wednesday",
+    "start": "09:20",
+    "end": "10:40",
+    "subject": "Pakistan Literature in English",
+    "teacher": "Dr. Sundas Tahreem",
+    "section": "BSEng-8",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 2
+  },
+  {
+    "room": "A203",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Wednesday",
+    "start": "10:40",
+    "end": "12:00",
+    "subject": "Semantics",
+    "teacher": "Sadaf Iftikhar",
+    "section": "BSEng-4",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 2
+  },
+  {
+    "room": "A203",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Wednesday",
+    "start": "12:00",
+    "end": "13:20",
+    "subject": "Theory and Practice of Language Teaching",
+    "teacher": "Ms. Sonia Kanwal",
+    "section": "BSEng-6",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 2
+  },
+  {
+    "room": "A203",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Wednesday",
+    "start": "13:20",
+    "end": "14:40",
+    "subject": "Introduction to Communication and Media",
+    "teacher": "Dr. Sumaira Abrar",
+    "section": "BSCMS-1",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 2
+  },
+  {
+    "room": "A203",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Wednesday",
+    "start": "14:40",
+    "end": "16:00",
+    "subject": "Global Poetry",
+    "teacher": "Dr. Rohma Saleem",
+    "section": "BSEng Additional",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 2
+  },
+  {
+    "room": "A203",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Thursday",
+    "start": "08:00",
+    "end": "09:20",
+    "subject": "Romantic and Victorian Poetry",
+    "teacher": "Kashif Jamshaid",
+    "section": "BSEng-5",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 2
+  },
+  {
+    "room": "A203",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Thursday",
+    "start": "09:20",
+    "end": "10:40",
+    "subject": "Introduction to Discourse Studies",
+    "teacher": "Sadaf Iftikhar",
+    "section": "BSEng-6",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 2
+  },
+  {
+    "room": "A203",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Thursday",
+    "start": "10:40",
+    "end": "12:00",
+    "subject": "Literary Theory & Criticism",
+    "teacher": "Dr. Sareer Ahmad",
+    "section": "BSEng-5 / Additional",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 2
+  },
+  {
+    "room": "A203",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Thursday",
+    "start": "13:20",
+    "end": "14:40",
+    "subject": "Introduction to Communication and Media",
+    "teacher": "Dr. Sumaira Abrar",
+    "section": "BSCMS-1",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 2
+  },
+  {
+    "room": "A203",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Thursday",
+    "start": "14:40",
+    "end": "16:00",
+    "subject": "Advisory Class",
+    "teacher": "Dr. Sadia Saeed",
+    "section": "BSEng-3",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 2
+  },
+  {
+    "room": "A203",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Friday",
+    "start": "08:00",
+    "end": "09:20",
+    "subject": "Functional English / English III: Communication & Presentation",
+    "teacher": "Adil Khan",
+    "section": "BSEng-1 / Additional",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 2
+  },
+  {
+    "room": "A203",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Friday",
+    "start": "09:20",
+    "end": "10:40",
+    "subject": "Introduction to Linguistics",
+    "teacher": "Afroz Ilyas",
+    "section": "BSEng-1",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 2
+  },
+  {
+    "room": "A203",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Friday",
+    "start": "10:40",
+    "end": "12:00",
+    "subject": "Grammar & Syntax",
+    "teacher": "Dr. Tahir Aslam",
+    "section": "BSEng-4",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 2
+  },
+  {
+    "room": "A203",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Friday",
+    "start": "12:00",
+    "end": "13:20",
+    "subject": "Advisory Class",
+    "teacher": "Dr. Tahir Aslam",
+    "section": "BSEng-4",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 2
+  },
+  {
+    "room": "A202",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Monday",
+    "start": "08:00",
+    "end": "09:20",
+    "subject": "African Literature",
+    "teacher": "Air Cdr. Tariq Qureshi",
+    "section": "BSEng-7",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 4
+  },
+  {
+    "room": "A202",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Monday",
+    "start": "09:20",
+    "end": "10:40",
+    "subject": "Second Language Acquisition / Intro to SLA",
+    "teacher": "Ms. Sonia Kanwal",
+    "section": "BSEng-5 / Additional",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 4
+  },
+  {
+    "room": "A202",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Monday",
+    "start": "10:40",
+    "end": "12:00",
+    "subject": "Poetry: 14th to 19th Century",
+    "teacher": "Adil Khan",
+    "section": "BSEng-3",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 4
+  },
+  {
+    "room": "A202",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Monday",
+    "start": "12:00",
+    "end": "13:20",
+    "subject": "Research Methods",
+    "teacher": "Dr. Humera Faraz",
+    "section": "BSEng-7 / Additional",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 4
+  },
+  {
+    "room": "A202",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Monday",
+    "start": "13:20",
+    "end": "14:40",
+    "subject": "Liberal Arts",
+    "teacher": "Dr. Nausheen Abbas",
+    "section": "BSEng-3",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 4
+  },
+  {
+    "room": "A202",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Monday",
+    "start": "14:40",
+    "end": "16:00",
+    "subject": "Liberal Arts",
+    "teacher": "Dr. Nausheen Abbas",
+    "section": "BSEng-3",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 4
+  },
+  {
+    "room": "A202",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Tuesday",
+    "start": "08:00",
+    "end": "09:20",
+    "subject": "Introduction to Sociolinguistics",
+    "teacher": "Mahwish Haider",
+    "section": "BSEng-6",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 4
+  },
+  {
+    "room": "A202",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Tuesday",
+    "start": "09:20",
+    "end": "10:40",
+    "subject": "Rise of the English Novel (18th to 19th Century)",
+    "teacher": "Dr. Sundas Tahreem",
+    "section": "BSEng Additional",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 4
+  },
+  {
+    "room": "A202",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Tuesday",
+    "start": "10:40",
+    "end": "12:00",
+    "subject": "Pakistan Literature in English",
+    "teacher": "Dr. Sundas Tahreem",
+    "section": "BSEng-8",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 4
+  },
+  {
+    "room": "A202",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Tuesday",
+    "start": "12:00",
+    "end": "13:20",
+    "subject": "Popular Fiction",
+    "teacher": "Ahmad Umer Ayaz",
+    "section": "BSEng-5",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 4
+  },
+  {
+    "room": "A202",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Tuesday",
+    "start": "13:20",
+    "end": "14:40",
+    "subject": "Film Studies",
+    "teacher": "Ahmad Umer Ayaz",
+    "section": "BSEng-6",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 4
+  },
+  {
+    "room": "A202",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Tuesday",
+    "start": "14:40",
+    "end": "16:00",
+    "subject": "Advisory Class",
+    "teacher": "Ahmad Umer Ayaz",
+    "section": "BSEng-7",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 4
+  },
+  {
+    "room": "A202",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Wednesday",
+    "start": "08:00",
+    "end": "09:20",
+    "subject": "Introduction to Environmental Sciences",
+    "teacher": "Dr. Mureed Kazim",
+    "section": "BSEng-3",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 4
+  },
+  {
+    "room": "A202",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Wednesday",
+    "start": "09:20",
+    "end": "10:40",
+    "subject": "Romantic and Victorian Poetry",
+    "teacher": "Kashif Jamshaid",
+    "section": "BSEng-5",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 4
+  },
+  {
+    "room": "A202",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Wednesday",
+    "start": "10:40",
+    "end": "12:00",
+    "subject": "Advisory Class",
+    "teacher": "Kashif Jamshaid",
+    "section": "BSEng-5",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 4
+  },
+  {
+    "room": "A202",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Wednesday",
+    "start": "12:00",
+    "end": "13:20",
+    "subject": "Poetry: 14th to 19th Century",
+    "teacher": "Adil Khan",
+    "section": "BSEng-3",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 4
+  },
+  {
+    "room": "A202",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Wednesday",
+    "start": "13:20",
+    "end": "14:40",
+    "subject": "Classical Poetry",
+    "teacher": "Dr. Rohma Saleem",
+    "section": "BSEng-4",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 4
+  },
+  {
+    "room": "A202",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Wednesday",
+    "start": "14:40",
+    "end": "16:00",
+    "subject": "Modern Literary Classics",
+    "teacher": "Kashif Jamshaid",
+    "section": "BSEng-6",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 4
+  },
+  {
+    "room": "A202",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Thursday",
+    "start": "08:00",
+    "end": "09:20",
+    "subject": "American Literature",
+    "teacher": "Adil Khan",
+    "section": "BSEng-7",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 4
+  },
+  {
+    "room": "A202",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Thursday",
+    "start": "09:20",
+    "end": "10:40",
+    "subject": "Functional English",
+    "teacher": "Kashif Jamshaid",
+    "section": "BSCMS-1",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 4
+  },
+  {
+    "room": "A202",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Thursday",
+    "start": "10:40",
+    "end": "12:00",
+    "subject": "Advisory Class",
+    "teacher": "Dr. Sumaira Abrar",
+    "section": "BSCMS-1",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 4
+  },
+  {
+    "room": "A202",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Thursday",
+    "start": "12:00",
+    "end": "13:20",
+    "subject": "Islamic Studies and Ethics",
+    "teacher": "Dr. Tariq Ejaz",
+    "section": "BSEng-1",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 4
+  },
+  {
+    "room": "A202",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Thursday",
+    "start": "13:20",
+    "end": "14:40",
+    "subject": "Expository Writing / English II: Composition Skills",
+    "teacher": "Ms. Sonia Kanwal",
+    "section": "BSEng-3 / Additional",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 4
+  },
+  {
+    "room": "A202",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Thursday",
+    "start": "14:40",
+    "end": "16:00",
+    "subject": "Second Language Acquisition / Intro to SLA",
+    "teacher": "Ms. Sonia Kanwal",
+    "section": "BSEng-5 / Additional",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 4
+  },
+  {
+    "room": "A202",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Friday",
+    "start": "10:40",
+    "end": "12:00",
+    "subject": "Applications of Information and Communication Technologies",
+    "teacher": "Syed Seerat Zahra",
+    "section": "BSEng-1",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 4
+  },
+  {
+    "room": "A202",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Friday",
+    "start": "12:00",
+    "end": "13:20",
+    "subject": "Applications of Information and Communication Technologies",
+    "teacher": "Syed Seerat Zahra",
+    "section": "BSEng-1",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 4
+  },
+  {
+    "room": "A202",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Friday",
+    "start": "14:40",
+    "end": "16:00",
+    "subject": "Mathematics & Logics V / Maths & Stats for Social Sciences",
+    "teacher": "Prof. Dr. Arjumand Seemab",
+    "section": "BSEng-1 / Additional",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 4
+  },
+  {
+    "room": "A206",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Monday",
+    "start": "08:00",
+    "end": "09:20",
+    "subject": "Expository Writing / English II: Composition Skills",
+    "teacher": "Ms. Sonia Kanwal",
+    "section": "BSEng-3 / Additional",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 5
+  },
+  {
+    "room": "A206",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Monday",
+    "start": "09:20",
+    "end": "10:40",
+    "subject": "Pakistan's Media Systems and Society",
+    "teacher": "Ms. Mashal Ayaz",
+    "section": "BSCMS-1",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 5
+  },
+  {
+    "room": "A206",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Monday",
+    "start": "10:40",
+    "end": "12:00",
+    "subject": "Mathematics & Logics-II",
+    "teacher": "Dr. Asad Ullah",
+    "section": "BSEng-4",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 5
+  },
+  {
+    "room": "A206",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Monday",
+    "start": "13:20",
+    "end": "14:40",
+    "subject": "Classical Poetry",
+    "teacher": "Dr. Rohma Saleem",
+    "section": "BSEng-4",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 5
+  },
+  {
+    "room": "A206",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Monday",
+    "start": "14:40",
+    "end": "16:00",
+    "subject": "Global Poetry",
+    "teacher": "Dr. Rohma Saleem",
+    "section": "BSEng Additional",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 5
+  },
+  {
+    "room": "A206",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Tuesday",
+    "start": "08:00",
+    "end": "09:20",
+    "subject": "Mathematics & Logics V / Maths & Stats for Social Sciences",
+    "teacher": "Prof. Dr. Arjumand Seemab",
+    "section": "BSEng-1 / Additional",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 5
+  },
+  {
+    "room": "A206",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Tuesday",
+    "start": "09:20",
+    "end": "10:40",
+    "subject": "Semantics",
+    "teacher": "Sadaf Iftikhar",
+    "section": "BSEng-4",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 5
+  },
+  {
+    "room": "A206",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Tuesday",
+    "start": "10:40",
+    "end": "12:00",
+    "subject": "Introduction to Discourse Studies",
+    "teacher": "Sadaf Iftikhar",
+    "section": "BSEng-6",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 5
+  },
+  {
+    "room": "A206",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Tuesday",
+    "start": "12:00",
+    "end": "13:20",
+    "subject": "Language and Brain",
+    "teacher": "Dr. Syeda Huma Batool Naqvi",
+    "section": "BSEng-7",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 5
+  },
+  {
+    "room": "A206",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Tuesday",
+    "start": "13:20",
+    "end": "14:40",
+    "subject": "Functional English",
+    "teacher": "Kashif Jamshaid",
+    "section": "BSCMS-1",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 5
+  },
+  {
+    "room": "A206",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Tuesday",
+    "start": "14:40",
+    "end": "16:00",
+    "subject": "Classical and Renaissance Drama",
+    "teacher": "Kashif Jamshaid",
+    "section": "BSEng-4",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 5
+  },
+  {
+    "room": "A206",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Wednesday",
+    "start": "08:00",
+    "end": "09:20",
+    "subject": "Grammar & Syntax",
+    "teacher": "Dr. Tahir Aslam",
+    "section": "BSEng-4",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 5
+  },
+  {
+    "room": "A206",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Wednesday",
+    "start": "09:20",
+    "end": "10:40",
+    "subject": "Introduction to Critical Pedagogy",
+    "teacher": "Ms. Sonia Kanwal",
+    "section": "BSEng-7",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 5
+  },
+  {
+    "room": "A206",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Wednesday",
+    "start": "10:40",
+    "end": "12:00",
+    "subject": "Rise of the English Novel (18th to 19th Century)",
+    "teacher": "Dr. Sundas Tahreem",
+    "section": "BSEng Additional",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 5
+  },
+  {
+    "room": "A206",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Wednesday",
+    "start": "12:00",
+    "end": "13:20",
+    "subject": "Media & Information Literacy",
+    "teacher": "Dr. Sumaira Abrar",
+    "section": "BSCMS-3",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 5
+  },
+  {
+    "room": "A206",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Wednesday",
+    "start": "13:20",
+    "end": "14:40",
+    "subject": "Advisory Class",
+    "teacher": "Ms. Sonia Kanwal",
+    "section": "BSEng-6",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 5
+  },
+  {
+    "room": "A206",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Thursday",
+    "start": "08:00",
+    "end": "09:20",
+    "subject": "Mathematics and Logics-I",
+    "teacher": "Prof. Dr. Arjumand Seemab",
+    "section": "BSCMS-1",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 5
+  },
+  {
+    "room": "A206",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Thursday",
+    "start": "09:20",
+    "end": "10:40",
+    "subject": "Morphology",
+    "teacher": "Dr. Sadia Saeed",
+    "section": "BSEng-3",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 5
+  },
+  {
+    "room": "A206",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Thursday",
+    "start": "10:40",
+    "end": "12:00",
+    "subject": "African Literature",
+    "teacher": "Air Cdr. Tariq Qureshi",
+    "section": "BSEng-7",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 5
+  },
+  {
+    "room": "A206",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Thursday",
+    "start": "13:20",
+    "end": "14:40",
+    "subject": "Popular Fiction",
+    "teacher": "Ahmad Umer Ayaz",
+    "section": "BSEng-5",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 5
+  },
+  {
+    "room": "A206",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Thursday",
+    "start": "14:40",
+    "end": "16:00",
+    "subject": "Philosophy: The Basics",
+    "teacher": "Ahmad Umer Ayaz",
+    "section": "BSEng-7",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 5
+  },
+  {
+    "room": "A206",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Friday",
+    "start": "08:00",
+    "end": "09:20",
+    "subject": "Foreign Language: French",
+    "teacher": "Tariq Amin",
+    "section": "BSCMS-3",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 5
+  },
+  {
+    "room": "A206",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Friday",
+    "start": "09:20",
+    "end": "10:40",
+    "subject": "Foreign Language: French",
+    "teacher": "Tariq Amin",
+    "section": "BSCMS-3",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 5
+  },
+  {
+    "room": "A206",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Friday",
+    "start": "10:40",
+    "end": "12:00",
+    "subject": "English for Specific Purposes",
+    "teacher": "Mahwish Haider",
+    "section": "BSEng-8",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 5
+  },
+  {
+    "room": "A206",
+    "building": "AUSOM",
+    "floor": 2,
+    "day": "Friday",
+    "start": "12:00",
+    "end": "13:20",
+    "subject": "Postcolonial Women Writings",
+    "teacher": "Dr. Maria Farooq Maan",
+    "section": "BSEng-8",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 5
+  },
+  {
+    "room": "A004",
+    "building": "AUSOM",
+    "floor": 0,
+    "day": "Monday",
+    "start": "09:20",
+    "end": "10:40",
+    "subject": "Introduction to Sociolinguistics",
+    "teacher": "Mahwish Haider",
+    "section": "BSEng-6",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 6
+  },
+  {
+    "room": "A004",
+    "building": "AUSOM",
+    "floor": 0,
+    "day": "Monday",
+    "start": "10:40",
+    "end": "12:00",
+    "subject": "Fehm-e-Quran II",
+    "teacher": "Uman Sarwar",
+    "section": "BSCMS-3",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 6
+  },
+  {
+    "room": "A004",
+    "building": "AUSOM",
+    "floor": 0,
+    "day": "Monday",
+    "start": "12:00",
+    "end": "13:20",
+    "subject": "Mathematics and Logics-I",
+    "teacher": "Prof. Dr. Arjumand Seemab",
+    "section": "BSCMS-1",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 6
+  },
+  {
+    "room": "A004",
+    "building": "AUSOM",
+    "floor": 0,
+    "day": "Tuesday",
+    "start": "08:00",
+    "end": "09:20",
+    "subject": "Fundamentals of News Reporting",
+    "teacher": "Ms. Mashal Ayaz",
+    "section": "BSCMS-3",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 6
+  },
+  {
+    "room": "A004",
+    "building": "AUSOM",
+    "floor": 0,
+    "day": "Tuesday",
+    "start": "09:20",
+    "end": "10:40",
+    "subject": "Introduction to Literary Studies",
+    "teacher": "Dr. Sareer Ahmad",
+    "section": "BSEng-1",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 6
+  },
+  {
+    "room": "A004",
+    "building": "AUSOM",
+    "floor": 0,
+    "day": "Tuesday",
+    "start": "10:40",
+    "end": "12:00",
+    "subject": "Media & Information Literacy",
+    "teacher": "Dr. Sumaira Abrar",
+    "section": "BSCMS-3",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 6
+  },
+  {
+    "room": "A004",
+    "building": "AUSOM",
+    "floor": 0,
+    "day": "Tuesday",
+    "start": "12:00",
+    "end": "13:20",
+    "subject": "Communication Theories",
+    "teacher": "Dr. Sumaira Abrar",
+    "section": "BSCMS-3",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 6
+  },
+  {
+    "room": "A004",
+    "building": "AUSOM",
+    "floor": 0,
+    "day": "Tuesday",
+    "start": "13:20",
+    "end": "14:40",
+    "subject": "Fundamentals of News Reporting Lab",
+    "teacher": "Ms. Mashal Ayaz",
+    "section": "BSCMS-3",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 6
+  },
+  {
+    "room": "A004",
+    "building": "AUSOM",
+    "floor": 0,
+    "day": "Tuesday",
+    "start": "14:40",
+    "end": "16:00",
+    "subject": "Fundamentals of News Reporting Lab",
+    "teacher": "Ms. Mashal Ayaz",
+    "section": "BSCMS-3",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 6
+  },
+  {
+    "room": "A004",
+    "building": "AUSOM",
+    "floor": 0,
+    "day": "Wednesday",
+    "start": "08:00",
+    "end": "09:20",
+    "subject": "Fundamentals of News Reporting",
+    "teacher": "Ms. Mashal Ayaz",
+    "section": "BSCMS-3",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 6
+  },
+  {
+    "room": "A004",
+    "building": "AUSOM",
+    "floor": 0,
+    "day": "Wednesday",
+    "start": "10:40",
+    "end": "12:00",
+    "subject": "Advisory Class",
+    "teacher": "Dr. Sumaira Abrar",
+    "section": "BSCMS-3",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 6
+  },
+  {
+    "room": "A004",
+    "building": "AUSOM",
+    "floor": 0,
+    "day": "Wednesday",
+    "start": "12:00",
+    "end": "13:20",
+    "subject": "English for Specific Purposes",
+    "teacher": "Mahwish Haider",
+    "section": "BSEng-8",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 6
+  },
+  {
+    "room": "A004",
+    "building": "AUSOM",
+    "floor": 0,
+    "day": "Wednesday",
+    "start": "13:20",
+    "end": "14:40",
+    "subject": "Ideology & Constitution of Pakistan",
+    "teacher": "Dr. Azizullah Kakar",
+    "section": "BSCMS-3",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 6
+  },
+  {
+    "room": "A004",
+    "building": "AUSOM",
+    "floor": 0,
+    "day": "Wednesday",
+    "start": "14:40",
+    "end": "16:00",
+    "subject": "Ideology & Constitution of Pakistan",
+    "teacher": "Dr. Azizullah Kakar",
+    "section": "BSCMS-3",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 6
+  },
+  {
+    "room": "A004",
+    "building": "AUSOM",
+    "floor": 0,
+    "day": "Thursday",
+    "start": "08:00",
+    "end": "09:20",
+    "subject": "Fehm-e-Quran II",
+    "teacher": "Uman Sarwar",
+    "section": "BSCMS-3",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 6
+  },
+  {
+    "room": "A004",
+    "building": "AUSOM",
+    "floor": 0,
+    "day": "Thursday",
+    "start": "09:20",
+    "end": "10:40",
+    "subject": "Communication Theories",
+    "teacher": "Dr. Sumaira Abrar",
+    "section": "BSCMS-3",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 6
+  },
+  {
+    "room": "A004",
+    "building": "AUSOM",
+    "floor": 0,
+    "day": "Thursday",
+    "start": "10:40",
+    "end": "12:00",
+    "subject": "Fahm-e-Quran I",
+    "teacher": "Uman Sarwar",
+    "section": "BSEng-1",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 6
+  },
+  {
+    "room": "A004",
+    "building": "AUSOM",
+    "floor": 0,
+    "day": "Thursday",
+    "start": "13:20",
+    "end": "14:40",
+    "subject": "Advisory Class",
+    "teacher": "Dr. Sundas Tahreem",
+    "section": "BSEng-8",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 6
+  },
+  {
+    "room": "A004",
+    "building": "AUSOM",
+    "floor": 0,
+    "day": "Thursday",
+    "start": "14:40",
+    "end": "16:00",
+    "subject": "AI-Assisted Content Design",
+    "teacher": "Ms. Mashal Ayaz",
+    "section": "BSCMS-3",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 6
+  },
+  {
+    "room": "A004",
+    "building": "AUSOM",
+    "floor": 0,
+    "day": "Friday",
+    "start": "08:00",
+    "end": "09:20",
+    "subject": "Applications of Information and Communication Technologies",
+    "teacher": "Syed Seerat Zahra",
+    "section": "BSCMS-1",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 6
+  },
+  {
+    "room": "A004",
+    "building": "AUSOM",
+    "floor": 0,
+    "day": "Friday",
+    "start": "09:20",
+    "end": "10:40",
+    "subject": "Applications of Information and Communication Technologies",
+    "teacher": "Syed Seerat Zahra",
+    "section": "BSCMS-1",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 6
+  },
+  {
+    "room": "A104",
+    "building": "AUSOM",
+    "floor": 1,
+    "day": "Monday",
+    "start": "08:45",
+    "end": "09:45",
+    "subject": "Advisory Class",
+    "teacher": "Sabir Muhammad",
+    "section": "BSIR-III",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 3
+  },
+  {
+    "room": "A104",
+    "building": "AUSOM",
+    "floor": 1,
+    "day": "Monday",
+    "start": "09:45",
+    "end": "10:45",
+    "subject": "International Relations Since 1945",
+    "teacher": "Ms. Aiza Azam",
+    "section": "BSIR-IIB",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 3
+  },
+  {
+    "room": "A104",
+    "building": "AUSOM",
+    "floor": 1,
+    "day": "Monday",
+    "start": "10:45",
+    "end": "11:45",
+    "subject": "Emerging Technologies and Global Security",
+    "teacher": "Mr. Ahmed Saleem",
+    "section": "BSIR-VI",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 3
+  },
+  {
+    "room": "A104",
+    "building": "AUSOM",
+    "floor": 1,
+    "day": "Monday",
+    "start": "11:45",
+    "end": "12:45",
+    "subject": "Entrepreneurship",
+    "teacher": "Mr. Imran Mehmood",
+    "section": "BSIR-III",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 3
+  },
+  {
+    "room": "A104",
+    "building": "AUSOM",
+    "floor": 1,
+    "day": "Monday",
+    "start": "12:45",
+    "end": "13:45",
+    "subject": "Entrepreneurship",
+    "teacher": "Mr. Imran Mehmood",
+    "section": "BSIR-III",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 3
+  },
+  {
+    "room": "A104",
+    "building": "AUSOM",
+    "floor": 1,
+    "day": "Tuesday",
+    "start": "07:45",
+    "end": "08:45",
+    "subject": "Human Resource Management",
+    "teacher": "Muhammad Anas",
+    "section": "BSIR-IIA",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 3
+  },
+  {
+    "room": "A104",
+    "building": "AUSOM",
+    "floor": 1,
+    "day": "Tuesday",
+    "start": "08:45",
+    "end": "09:45",
+    "subject": "Geo-political Structure of the World",
+    "teacher": "Ms. Aiza Azam",
+    "section": "BSIR-IIA",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 3
+  },
+  {
+    "room": "A104",
+    "building": "AUSOM",
+    "floor": 1,
+    "day": "Tuesday",
+    "start": "09:45",
+    "end": "10:45",
+    "subject": "Geo-political Structure of the World",
+    "teacher": "Ms. Aiza Azam",
+    "section": "BSIR-IIA",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 3
+  },
+  {
+    "room": "A104",
+    "building": "AUSOM",
+    "floor": 1,
+    "day": "Tuesday",
+    "start": "10:45",
+    "end": "11:45",
+    "subject": "Introduction to Sociology",
+    "teacher": "Qasai",
+    "section": "BSIR-III",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 3
+  },
+  {
+    "room": "A104",
+    "building": "AUSOM",
+    "floor": 1,
+    "day": "Tuesday",
+    "start": "11:45",
+    "end": "12:45",
+    "subject": "Geo-political Structure of the World",
+    "teacher": "Ayesha Jamil",
+    "section": "BSIR-IIB",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 3
+  },
+  {
+    "room": "A104",
+    "building": "AUSOM",
+    "floor": 1,
+    "day": "Tuesday",
+    "start": "12:45",
+    "end": "13:45",
+    "subject": "Geo-political Structure of the World",
+    "teacher": "Ayesha Jamil",
+    "section": "BSIR-IIB",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 3
+  },
+  {
+    "room": "A104",
+    "building": "AUSOM",
+    "floor": 1,
+    "day": "Wednesday",
+    "start": "08:45",
+    "end": "09:45",
+    "subject": "Regional Connectivity and CPEC",
+    "teacher": "Isra Zaheer",
+    "section": "BSIR-VII",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 3
+  },
+  {
+    "room": "A104",
+    "building": "AUSOM",
+    "floor": 1,
+    "day": "Wednesday",
+    "start": "09:45",
+    "end": "10:45",
+    "subject": "Regional and International Organizations",
+    "teacher": "Ayesha Jamil",
+    "section": "BSIR-IV",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 3
+  },
+  {
+    "room": "A104",
+    "building": "AUSOM",
+    "floor": 1,
+    "day": "Wednesday",
+    "start": "10:45",
+    "end": "11:45",
+    "subject": "Regional and International Organizations",
+    "teacher": "Ayesha Jamil",
+    "section": "BSIR-IV",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 3
+  },
+  {
+    "room": "A104",
+    "building": "AUSOM",
+    "floor": 1,
+    "day": "Wednesday",
+    "start": "11:45",
+    "end": "12:45",
+    "subject": "Introduction to Political Science",
+    "teacher": "Sabir Muhammad",
+    "section": "BSIR-IIB",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 3
+  },
+  {
+    "room": "A104",
+    "building": "AUSOM",
+    "floor": 1,
+    "day": "Wednesday",
+    "start": "12:45",
+    "end": "13:45",
+    "subject": "Introduction to Political Science",
+    "teacher": "Sabir Muhammad",
+    "section": "BSIR-IIB",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 3
+  },
+  {
+    "room": "A104",
+    "building": "AUSOM",
+    "floor": 1,
+    "day": "Thursday",
+    "start": "07:45",
+    "end": "08:45",
+    "subject": "Advisory Class",
+    "teacher": "Dr. Zaid Mehmood",
+    "section": "BSIR-VIII",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 3
+  },
+  {
+    "room": "A104",
+    "building": "AUSOM",
+    "floor": 1,
+    "day": "Thursday",
+    "start": "08:45",
+    "end": "09:45",
+    "subject": "State, Power, and World Politics",
+    "teacher": "Ayesha Jamil",
+    "section": "BSIR-I",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 3
+  },
+  {
+    "room": "A104",
+    "building": "AUSOM",
+    "floor": 1,
+    "day": "Thursday",
+    "start": "09:45",
+    "end": "10:45",
+    "subject": "State, Power, and World Politics",
+    "teacher": "Ayesha Jamil",
+    "section": "BSIR-I",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 3
+  },
+  {
+    "room": "A104",
+    "building": "AUSOM",
+    "floor": 1,
+    "day": "Thursday",
+    "start": "11:45",
+    "end": "12:45",
+    "subject": "Foreign Policy of Pakistan",
+    "teacher": "Isra Zaheer",
+    "section": "BSIR-VI",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 3
+  },
+  {
+    "room": "A104",
+    "building": "AUSOM",
+    "floor": 1,
+    "day": "Thursday",
+    "start": "12:45",
+    "end": "13:45",
+    "subject": "Expository Writing",
+    "teacher": "Ms. Afroz Ilyas",
+    "section": "BSIR-III",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 3
+  },
+  {
+    "room": "A104",
+    "building": "AUSOM",
+    "floor": 1,
+    "day": "Friday",
+    "start": "07:45",
+    "end": "08:45",
+    "subject": "Regional Connectivity and CPEC",
+    "teacher": "Isra Zaheer",
+    "section": "BSIR-VII",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 3
+  },
+  {
+    "room": "A104",
+    "building": "AUSOM",
+    "floor": 1,
+    "day": "Friday",
+    "start": "09:45",
+    "end": "10:45",
+    "subject": "Islamic Studies and Ethics (50 mins class)",
+    "teacher": "Dr. Tariq Ejaz",
+    "section": "BSIR-I",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 3
+  },
+  {
+    "room": "A104",
+    "building": "AUSOM",
+    "floor": 1,
+    "day": "Friday",
+    "start": "10:45",
+    "end": "11:45",
+    "subject": "Military Strategy and Policy",
+    "teacher": "Faraz Haider",
+    "section": "BSIR-VIII",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 3
+  },
+  {
+    "room": "A104",
+    "building": "AUSOM",
+    "floor": 1,
+    "day": "Friday",
+    "start": "11:45",
+    "end": "12:45",
+    "subject": "Generative AI for Education",
+    "teacher": "Faraz Haider",
+    "section": "BSIR-IV",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 3
+  },
+  {
+    "room": "A104",
+    "building": "AUSOM",
+    "floor": 1,
+    "day": "Friday",
+    "start": "12:45",
+    "end": "13:45",
+    "subject": "Intelligence and National Security",
+    "teacher": "Mr. Ahmed Saleem",
+    "section": "BSIR-VI",
+    "sources": [
+      "CamScanner room-wise timetable 20 Nov 2026"
+    ],
+    "sourcePage": 3
+  }
+]
